@@ -19,13 +19,16 @@
 </div>
 
 <p align="left">
+<a href="https://orcid.org/0009-0001-0603-9796" target="_blank"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" height="30"></a>&nbsp;
+<a href="https://scholar.google.com/citations?user=8HkUL6kAAAAJ&hl=en" target="_blank"><img src="https://img.shields.io/badge/Google%20Scholar-4285F4?style=for-the-badge&logo=googlescholar&logoColor=white" height="30"></a>&nbsp;
+<a href="https://aclanthology.org/people/amirhossein-ghanipour-amirhandeh/" target="_blank"><img src="https://img.shields.io/badge/ACL%20Anthology-000000?style=for-the-badge&logo=bookstack&logoColor=white" height="30"></a>&nbsp;
 <a href="https://twitter.com/v1ll3n9" target="_blank"><img src="https://img.shields.io/badge/Twitter-1DA1F2?style=for-the-badge&logo=twitter&logoColor=white" height="30"></a>&nbsp;
 <a href="https://www.linkedin.com/in/amirhosseinghanipour/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" height="30"></a>&nbsp;
 <a href="https://open.spotify.com/user/31fhwowiomfbvg6vk4bcumm4snae?si=47a9d65ac5644f3c" target="_blank"><img src="https://img.shields.io/badge/Spotify-1DB954?style=for-the-badge&logo=spotify&logoColor=white" height="30"></a>&nbsp;
 <a href="https://crates.io/users/amirhosseinghanipour" target="_blank"><img src="https://img.shields.io/badge/crates.io-000000?style=for-the-badge&logo=rust&logoColor=white" height="30"></a>&nbsp;
 </p>
 
-Hello world! I'm Amirhossein Ghanipour Amirhandeh, a machine learning researcher and software engineer working on speech and natural language processing.
+Hello world! I'm Amirhossein Ghanipour Amirhandeh, a machine learning researcher and software engineer working on computational linguistics, mostly speaker recognition.
 
 My primary interest lies inside the model like understanding what neural networks actually learn, how representations form and disentangle, and why architectures behave the way they do beneath their benchmarks. Outside of research, I'm a Rustacean and build cross-platform software in Flutter. Also, I'm actively maintaining my arch-based distro [Archelinux](https://archelinux.github.io/archelinux.org/index.html) for nerds and modal evangelists just like you.
 
