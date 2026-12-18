@@ -28,7 +28,7 @@
 <a href="https://crates.io/users/amirhosseinghanipour" target="_blank"><img src="https://img.shields.io/badge/crates.io-000000?style=for-the-badge&logo=rust&logoColor=white" height="30"></a>&nbsp;
 </p>
 
-Hello world! I'm Amirhossein Ghanipour Amirhandeh, a machine learning researcher and software engineer working on computational linguistics, mostly speaker recognition.
+Hello world! I'm Amirhossein Ghanipour Amirhandeh, a machine learning researcher and software engineer working on speech technology, mostly speaker recognition and deepfake detection. I'm an AI engineer at Donget Digital in London and co-founder of followthearc.
 
 My primary interest lies inside the model like understanding what neural networks actually learn, how representations form and disentangle, and why architectures behave the way they do beneath their benchmarks. Outside of research, I'm a Rustacean and build cross-platform software in Flutter. Also, I'm actively maintaining my arch-based distro [Archelinux](https://archelinux.github.io/archelinux.org/index.html) for nerds and modal evangelists just like you.
 
